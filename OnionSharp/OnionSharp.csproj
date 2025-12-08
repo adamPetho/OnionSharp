@@ -2,10 +2,6 @@
 
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework>
-    <ImplicitUsings>enable</ImplicitUsings>
-    <Nullable>enable</Nullable>
-    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
-    <GeneratePackageOnBuild>False</GeneratePackageOnBuild>
     <Title>OnionSharp</Title>
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
@@ -15,10 +11,14 @@
 	<Authors>AP</Authors>
 	<Company />
 	<Description>Implement and use Tor in your projects simply and quickly.</Description>
-	<PackageProjectUrl></PackageProjectUrl>
+	<PackageProjectUrl>https://github.com/adamPetho/OnionSharp</PackageProjectUrl>
 	<PackageReadmeFile>README.md</PackageReadmeFile>
 	<RepositoryUrl>https://github.com/adamPetho/OnionSharp</RepositoryUrl>
 	<PackageTags>tor;c#;csharp;privacy</PackageTags>
+	<ImplicitUsings>enable</ImplicitUsings>
+	<Nullable>enable</Nullable>
+	<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+	<GeneratePackageOnBuild>False</GeneratePackageOnBuild>
   </PropertyGroup>
 
   <ItemGroup>
