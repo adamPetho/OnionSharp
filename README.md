@@ -42,4 +42,4 @@ await myHttpClient.GetAsync("http://explorerzydxu5ecjrkwceayqybizmpjjznk5izmitf2
 
 # Don't trust, verify!
 The nuget package contains a built-in tor.exe. In case you don't trust it, you can replace it with a tor.exe you get by yourself.
-Download (tor.exe)[https://www.torproject.org/download/tor/] from the official site and replace the executable with your new one.
+Download [tor.exe](https://www.torproject.org/download/tor/) from the official site and replace the executable with your new one.
