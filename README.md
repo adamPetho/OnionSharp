@@ -1,5 +1,6 @@
 # OnionSharp
-Implement Tor easily into your C# projects.
+Implement Tor easily into your C# projects. <br>
+Nuget: https://www.nuget.org/packages/OnionSharp
 
 # DISCLAIMER
 The Tor implementation was completely taken out of [WalletWasabi](https://github.com/WalletWasabi/WalletWasabi). 
@@ -39,6 +40,8 @@ var myHttpClient = onionClientFactory.CreateClient("name-of-your-client");
 // Send requests to onion address (for example)
 await myHttpClient.GetAsync("http://explorerzydxu5ecjrkwceayqybizmpjjznk5izmitf2modhcusuqlid.onion/api/mempool/recent");
 ```
+or check out my sample projects for even more code examples:
+https://github.com/adamPetho/Sample-Project-OnionSharp
 
 # Don't trust, verify!
 The nuget package contains a built-in tor.exe. In case you don't trust it, you can replace it with a tor.exe you get by yourself.
